@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Verma | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6', 
+                        secondary: '#1d4ed8',
+                        dark: '#0f172a', 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in {
+            animation: fadeIn 1s ease-in forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-primary tracking-tight">AMAN VERMA</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-primary transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-primary transition-colors font-medium">About</a>
+                    <a href="#skills" class="text-gray-600 hover:text-primary transition-colors font-medium">Skills</a>
+                    <a href="#projects" class="text-gray-600 hover:text-primary transition-colors font-medium">Projects</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary transition-colors font-medium">Contact</a>
+                </div>
+                <button id="mobile-menu-button" class="inline-flex items-center justify-center rounded-full border border-gray-200 bg-white p-2 text-gray-700 shadow-sm transition hover:bg-gray-100 focus:outline-none md:hidden" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="sr-only">Toggle navigation</span>
+                    <i id="mobile-menu-icon" class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden mt-3 rounded-2xl bg-white/95 border border-gray-200 shadow-lg p-4 space-y-3">
+                <a href="#home" class="block rounded-xl px-4 py-3 text-gray-700 hover:bg-primary/10 hover:text-primary transition">Home</a>
+                <a href="#about" class="block rounded-xl px-4 py-3 text-gray-700 hover:bg-primary/10 hover:text-primary transition">About</a>
+                <a href="#skills" class="block rounded-xl px-4 py-3 text-gray-700 hover:bg-primary/10 hover:text-primary transition">Skills</a>
+                <a href="#projects" class="block rounded-xl px-4 py-3 text-gray-700 hover:bg-primary/10 hover:text-primary transition">Projects</a>
+                <a href="#contact" class="block rounded-xl px-4 py-3 text-gray-700 hover:bg-primary/10 hover:text-primary transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 space-y-6 fade-in text-center md:text-left z-10">
+                <p class="text-primary font-semibold tracking-wide uppercase">Hello, I'm</p>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                    Aman Verma
+                </h1>
+                <h2 class="text-2xl md:text-3xl text-gray-600 font-medium">
+                    Computer Science Undergraduate
+                </h2>
+                <p class="text-lg text-gray-500 max-w-lg mx-auto md:mx-0">
+                    Passionate about building scalable web applications and AI-powered systems. Currently studying at Galgotias University.
+                </p>
+                <div class="flex justify-center md:justify-start gap-4 pt-4">
+                    <a href="#contact" class="px-8 py-3 bg-primary text-white font-medium rounded-full shadow-lg hover:bg-secondary hover:shadow-xl transition-all duration-300">
+                        Contact Me
+                    </a>
+                    <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="px-8 py-3 border-2 border-gray-300 text-gray-700 font-medium rounded-full hover:border-gray-800 hover:text-gray-900 transition-all duration-300">
+                        <i class="fab fa-github mr-2"></i>GitHub
+                    </a>
+                    <a href="Aman Verma.pdf" download class="px-8 py-3 bg-gray-900 text-white font-medium rounded-full shadow-lg hover:bg-gray-800 transition-all duration-300">
+                        <i class="fas fa-download mr-2"></i>Download Resume
+                    </a>
+                </div>
+                <div class="flex justify-center md:justify-start space-x-6 pt-6">
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-600 text-2xl transition-colors"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-900 text-2xl transition-colors"><i class="fab fa-github"></i></a>
+                    <a href="mailto:amanverma9556@gmail.com" class="text-gray-400 hover:text-red-500 text-2xl transition-colors"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center relative fade-in delay-200">
+                <div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-full blur-3xl transform scale-110"></div>
+                <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-8 border-white shadow-2xl">
+            
+                    <img src="profile.jpg" alt="Aman Verma" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/400?text=Your+Photo+Here'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2 space-y-6">
+                    <h3 class="text-2xl font-bold text-gray-800">Summary</h3>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        Computer Science undergraduate with strong skills in Java, Data Structures, and Full-Stack Development. Experienced in building scalable web applications and AI-powered systems. Seeking opportunities to apply technical skills in real-world projects.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        I am currently pursuing my B.Tech at Galgotias University. I love solving problems (450+ DSA problems solved) and building projects outside the academic curriculum.
+                    </p>
+                </div>
+                
+                <div class="md:w-1/2 space-y-8">
+                    <h3 class="text-2xl font-bold text-gray-800">Education</h3>
+                    
+                    <div class="relative border-l-2 border-gray-200 pl-6 pb-2">
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1"></div>
+                        <h4 class="text-xl font-bold text-gray-800">B.Tech in Computer Science</h4>
+                        <p class="text-primary font-medium">Galgotias University | Sep 2022 – May 2026</p>
+                        <p class="text-gray-600 mt-2">CGPA: 8.0/10</p>
+                    </div>
+                    
+                    <div class="relative border-l-2 border-gray-200 pl-6 pb-2">
+                        <div class="absolute w-4 h-4 bg-gray-300 rounded-full -left-[9px] top-1"></div>
+                        <h4 class="text-xl font-bold text-gray-800">Class 12 (PCM)</h4>
+                        <p class="text-primary font-medium">Dr Ashok Kumar Smarak Inter College | 2021</p>
+                        <p class="text-gray-600 mt-2">Percentage: 84%</p>
+                    </div>
+                    
+                    <div class="relative border-l-2 border-gray-200 pl-6 pb-2">
+                        <div class="absolute w-4 h-4 bg-gray-300 rounded-full -left-[9px] top-1"></div>
+                        <h4 class="text-xl font-bold text-gray-800">Class 10</h4>
+                        <p class="text-primary font-medium">Jai Ram Verma Bapu Smarak Inter College | 2019</p>
+                        <p class="text-gray-600 mt-2">Percentage: 75.6%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Technical Skills</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Programming Languages -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Programming</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Java</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">JavaScript</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Python (Basic)</span>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Frontend</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">HTML</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">CSS</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">React.js</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Tailwind CSS</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Backend & DB</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Node.js</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Express.js</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Flask</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Firebase</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">JSP</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Core Subjects -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Core Subjects</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Data Structures</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">DBMS</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">OOPS</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Tools & Platforms</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Git</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">GitHub</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">VS Code</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Google Colab</span>
+                    </div>
+                </div>
+                
+                <!-- Certifications -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Certifications</h3>
+                    <ul class="list-disc list-inside text-gray-600 text-sm space-y-2">
+                        <li>Java Foundation Course – Oracle Academy</li>
+                        <li>Full Stack Web Development</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Projects</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="h-48 bg-gradient-to-r from-blue-500 to-indigo-600 flex items-center justify-center text-white text-5xl group-hover:scale-105 transition-transform duration-500">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sync Sphere</h3>
+                        <p class="text-sm text-primary font-medium mb-3">AI-Powered Collaboration App</p>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Developed an AI-integrated collaboration platform enabling real-time video calls, chat messaging, and academic tools for 100+ users. Integrated OpenAI chatbot, improving user engagement by 60%.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">WebRTC</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Socket.io</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Firebase</span>
+                        </div>
+                        <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-secondary font-medium text-sm flex items-center">
+                            View on GitHub <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="h-48 bg-gradient-to-r from-violet-500 to-fuchsia-600 flex items-center justify-center text-white text-5xl group-hover:scale-105 transition-transform duration-500">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Text-Guided Diffusion Framework</h3>
+                        <p class="text-sm text-primary font-medium mb-3">Natural-Language Video Editing</p>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Built a React + Vite framework that lets users transform videos through natural language prompts, replacing complex editing workflows with an intuitive AI-driven interface.
+                            Reduced manual frame-by-frame editing from hours to minutes using automated style and content diffusion processing.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">React.js</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Tailwind CSS</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Vite</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">JavaScript</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Axios</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">React Dropzone</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">APIs</span>
+                        </div>
+                        <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-secondary font-medium text-sm flex items-center">
+                            View on GitHub <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="h-48 bg-gradient-to-r from-red-500 to-pink-600 flex items-center justify-center text-white text-5xl group-hover:scale-105 transition-transform duration-500">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Rogue AP Detection</h3>
+                        <p class="text-sm text-primary font-medium mb-3">Monitoring System</p>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Developed a tool to detect and classify rogue Wi-Fi networks using SSID and BSSID analysis. Built a Flask-based dashboard to visualize scan results and risk scores, achieving 2–4s detection latency.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Python</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Flask</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Network Security</span>
+                        </div>
+                        <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-secondary font-medium text-sm flex items-center">
+                            View on GitHub <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="h-48 bg-gradient-to-r from-green-500 to-teal-600 flex items-center justify-center text-white text-5xl group-hover:scale-105 transition-transform duration-500">
+                        <i class="fas fa-money-check-alt"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Automated Teller Machine</h3>
+                        <p class="text-sm text-primary font-medium mb-3">Java ATM System</p>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Developed a Java-based ATM system using JDBC and SQL with functionalities such as withdrawal, deposit, and transaction history.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">Java</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">JDBC</span>
+                            <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded">SQL</span>
+                        </div>
+                        <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-secondary font-medium text-sm flex items-center">
+                            View on GitHub <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+            <div class="w-20 h-1 bg-primary mx-auto rounded-full mb-8"></div>
+            <p class="text-gray-400 text-lg mb-12">
+                I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-12">
+                <div class="flex items-center gap-4 text-gray-300">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-xl text-primary">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-sm text-gray-500">Email</p>
+                        <a href="mailto:amanverma9556@gmail.com" class="hover:text-primary transition-colors">amanverma9556@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 text-gray-300">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-xl text-primary">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-sm text-gray-500">Phone</p>
+                        <a href="tel:+918429711678" class="hover:text-primary transition-colors">+91 8429711678</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 text-gray-300">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-xl text-primary">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-sm text-gray-500">Location</p>
+                        <p>Uttar Pradesh, India</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="mailto:amanverma9556@gmail.com" class="inline-block px-8 py-3 bg-primary text-white font-medium rounded-full hover:bg-secondary transition-colors shadow-lg hover:shadow-xl">
+                    Say Hello
+                </a>
+                <a href="Aman Verma.pdf" download class="inline-block px-8 py-3 bg-white text-gray-900 font-medium rounded-full border border-gray-300 hover:bg-gray-100 transition-colors shadow-sm hover:shadow-md">
+                    <i class="fas fa-download mr-2"></i>Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-8 text-center text-gray-400">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                <a href="https://github.com/Vermaaman84" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                <a href="mailto:amanverma9556@gmail.com" class="hover:text-white transition-colors"><i class="fas fa-code text-xl"></i></a>
+            </div>
+            <p>&copy; 2026 Aman Verma. Built with Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll spy or animations can go here if needed
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    const icon = document.getElementById('mobile-menu-icon');
+                    if (icon) icon.classList.replace('fa-x', 'fa-bars');
+                }
+            });
+        });
+
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                if (mobileMenuIcon) {
+                    mobileMenuIcon.classList.toggle('fa-bars');
+                    mobileMenuIcon.classList.toggle('fa-x');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
